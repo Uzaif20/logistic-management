@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, '../frontend')));
 
 // --- DATABASE CONNECTION ---
-mongoose.connect('mongodb://localhost:27017/transportDB')
+mongoose.connect('your database url')
     .then(() => console.log("✅ Database Connected: transportDB"))
     .catch(err => console.error("❌ Connection Error:", err));
 
@@ -69,7 +69,7 @@ const nodemailer = require('nodemailer');
 const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
-        user: 'parthivptl2003@gmail.com', // Your Gmail
+        user: 'your mail id', // Your Gmail
         pass: 'ulrh luwd hmqd rwur'    // Your Google App Password
     }
 });
